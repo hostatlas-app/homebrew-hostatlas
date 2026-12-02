@@ -14,16 +14,16 @@
 class Agent < Formula
   desc "HostAtlas agent — on-host telemetry, auto-recovery, SSH gating"
   homepage "https://hostatlas.app"
-  version "1.1.2"
+  version "1.1.3"
   license "Apache-2.0"
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://install.hostatlas.app/agent/v#{version}/hostatlas-agent-linux-arm64"
-      sha256 "77a6453e10a84052a266699721fc6fc0bd26148aba8530d1e88d4f32a89c42bc"
+      sha256 "f054deb3548cbe6f5315290003ef6adc7186b00c2c1eb471e42efbf9895fbbf5"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://install.hostatlas.app/agent/v#{version}/hostatlas-agent-linux-amd64"
-      sha256 "d89d401c6b1494271af31a68b0f70cea4a9ab1a10f1117aa88eb005a76b21a59"
+      sha256 "5dabd600c50950ba47f523e1b94ecb554e15c0fd477969b5aa7364289ce3498e"
     end
   end
 
